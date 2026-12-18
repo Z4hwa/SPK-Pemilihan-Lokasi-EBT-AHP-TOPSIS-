@@ -1,0 +1,143 @@
+{
+  "analysis": {
+    "id": 1,
+    "nama": "plts cirata",
+    "matriks": "[[1,9,1,0.16666666666666666,0.2,0.2],[0.1111111111111111,1,0.2,0.25,0.16666666666666666,0.14285714285714285],[1,5,1,0.16666666666666666,0.2,0.16666666666666666],[6,4,6,1,0.2,0.3333333333333333],[5,6,5,5,1,0.125],[5,7,6,3,8,1]]",
+    "bobot": "[{\"kode\":\"C1\",\"nama\":\"Radiasi matahari (GHI)\",\"bobot\":0.0880084285227666},{\"kode\":\"C2\",\"nama\":\"Jarak ke jaringan PLN\",\"bobot\":0.02725812003944275},{\"kode\":\"C3\",\"nama\":\"Harga lahan\",\"bobot\":0.0643519453608388},{\"kode\":\"C4\",\"nama\":\"Luas lahan tersedia\",\"bobot\":0.17716716251009434},{\"kode\":\"C5\",\"nama\":\"Kebutuhan listrik setempat\",\"bobot\":0.23527322772917006},{\"kode\":\"C6\",\"nama\":\"Risiko bencana\",\"bobot\":0.4079411158376875}]",
+    "lambdaMax": 7.702236665811949,
+    "cr": 0.27455430093741107,
+    "ringkasan": "Kubu Raya, Kalimantan Barat menempati peringkat pertama dengan nilai preferensi 0.777, unggul 3.0 poin persentase dari Muara Enim. Hasil ini paling dipengaruhi oleh kriteria Risiko bencana (40.8%) dan Kebutuhan listrik setempat (23.5%). Matriks perbandingan AHP belum konsisten (CR > 0,1) sehingga penilaian perlu ditinjau ulang. Hasil adalah rekomendasi awal; lakukan survei lapangan dan studi kelayakan sebelum keputusan investasi.",
+    "sumberRingkasan": "Ringkasan otomatis berbasis aturan",
+    "updatedAt": "2026-12-18T08:28:21.154Z",
+    "createdAt": "2026-12-18T08:28:21.154Z"
+  },
+  "ahp": {
+    "weights": [
+      0.0880084285227666,
+      0.02725812003944275,
+      0.0643519453608388,
+      0.17716716251009434,
+      0.23527322772917006,
+      0.4079411158376875
+    ],
+    "lambdaMax": 7.702236665811949,
+    "ci": 0.34044733316238973,
+    "ri": 1.24,
+    "cr": 0.27455430093741107,
+    "consistent": false
+  },
+  "weights": [
+    {
+      "kode": "C1",
+      "nama": "Radiasi matahari (GHI)",
+      "bobot": 0.0880084285227666
+    },
+    {
+      "kode": "C2",
+      "nama": "Jarak ke jaringan PLN",
+      "bobot": 0.02725812003944275
+    },
+    {
+      "kode": "C3",
+      "nama": "Harga lahan",
+      "bobot": 0.0643519453608388
+    },
+    {
+      "kode": "C4",
+      "nama": "Luas lahan tersedia",
+      "bobot": 0.17716716251009434
+    },
+    {
+      "kode": "C5",
+      "nama": "Kebutuhan listrik setempat",
+      "bobot": 0.23527322772917006
+    },
+    {
+      "kode": "C6",
+      "nama": "Risiko bencana",
+      "bobot": 0.4079411158376875
+    }
+  ],
+  "ranking": [
+    {
+      "index": 6,
+      "dPlus": 0.047394831585591414,
+      "dMinus": 0.165272069580365,
+      "closeness": 0.7771405360883759,
+      "peringkat": 1,
+      "LocationId": 7,
+      "nama": "Kubu Raya",
+      "provinsi": "Kalimantan Barat"
+    },
+    {
+      "index": 5,
+      "dPlus": 0.05166123126083399,
+      "dMinus": 0.15238018701548547,
+      "closeness": 0.7468100756343857,
+      "peringkat": 2,
+      "LocationId": 6,
+      "nama": "Muara Enim",
+      "provinsi": "Sumatera Selatan"
+    },
+    {
+      "index": 3,
+      "dPlus": 0.08707687483895579,
+      "dMinus": 0.13675454062301767,
+      "closeness": 0.6109711647972436,
+      "peringkat": 3,
+      "LocationId": 4,
+      "nama": "Grobogan",
+      "provinsi": "Jawa Tengah"
+    },
+    {
+      "index": 0,
+      "dPlus": 0.08646760925523145,
+      "dMinus": 0.10017008441801228,
+      "closeness": 0.5367087561282515,
+      "peringkat": 4,
+      "LocationId": 1,
+      "nama": "Kupang",
+      "provinsi": "Nusa Tenggara Timur"
+    },
+    {
+      "index": 7,
+      "dPlus": 0.11912449111397831,
+      "dMinus": 0.06430532154680313,
+      "closeness": 0.3505718106234104,
+      "peringkat": 5,
+      "LocationId": 8,
+      "nama": "Aceh Besar",
+      "provinsi": "Aceh"
+    },
+    {
+      "index": 4,
+      "dPlus": 0.13601967750539543,
+      "dMinus": 0.0624698038175984,
+      "closeness": 0.31472601671996836,
+      "peringkat": 6,
+      "LocationId": 5,
+      "nama": "Karangasem",
+      "provinsi": "Bali"
+    },
+    {
+      "index": 1,
+      "dPlus": 0.12552706555227944,
+      "dMinus": 0.05598155539702035,
+      "closeness": 0.30842367213322336,
+      "peringkat": 7,
+      "LocationId": 2,
+      "nama": "Lombok Tengah",
+      "provinsi": "Nusa Tenggara Barat"
+    },
+    {
+      "index": 2,
+      "dPlus": 0.15359512815145143,
+      "dMinus": 0.045970811265393985,
+      "closeness": 0.23035399427239925,
+      "peringkat": 8,
+      "LocationId": 3,
+      "nama": "Donggala",
+      "provinsi": "Sulawesi Tengah"
+    }
+  ]
+}
