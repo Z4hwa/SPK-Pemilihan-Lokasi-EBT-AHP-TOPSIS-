@@ -1,9 +1,9 @@
--Kelompok 6
--Kelas: D
--Nama Anggota:
--Deswita Riani (2610312117)
--Muhammad Syahril Ramadhan (2610312109)
--Zahwa Naurah Naryomi (2610312110)
+Kelompok 6
+Kelas: D
+Nama Anggota:
+Deswita Riani (2610312117)
+Muhammad Syahril Ramadhan (2610312109)
+Zahwa Naurah Naryomi (2610312110)
 
 # SPK Pemilihan Lokasi EBT (AHP + TOPSIS)
 Node.js, Express, EJS (layout.ejs), Sequelize (SQLite).
