@@ -11,7 +11,7 @@ Node.js, Express, EJS (layout.ejs), Sequelize (SQLite).
 ## Menjalankan
     npm install
     npm start       
-  # https://zvfs36d5-3000.asse.devtunnels.ms/ (link aplikasi)
+lalu buka https://zvfs36d5-3000.asse.devtunnels.ms/ 
 ## Struktur
 classes/ (OOP: DecisionMethod > AHP, TOPSIS) · models/ (Sequelize) · services/ · routes/ · views/ · data/seed.js
 ## Catatan data
