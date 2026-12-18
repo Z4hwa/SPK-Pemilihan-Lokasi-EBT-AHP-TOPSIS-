@@ -1,8 +1,16 @@
+-Kelompok 6
+-Kelas: D
+-Nama Anggota:
+-Deswita Riani (2610312117)
+-Muhammad Syahril Ramadhan (2610312109)
+-Zahwa Naurah Naryomi (2610312110)
+
 # SPK Pemilihan Lokasi EBT (AHP + TOPSIS)
 Node.js, Express, EJS (layout.ejs), Sequelize (SQLite).
 ## Menjalankan
     npm install
-    npm start        # http://localhost:3000 (seed otomatis 300+ lokasi saat database kosong)
+    npm start        
+lalu buka https://zvfs36d5-3000.asse.devtunnels.ms/
 ## Struktur
 classes/ (OOP: DecisionMethod > AHP, TOPSIS) · models/ (Sequelize) · services/ · routes/ · views/ · data/seed.js
 ## Catatan data
