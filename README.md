@@ -1,4 +1,11 @@
-# ☀️ Aplikasi Pemilihan Lokasi PLTS Menggunakan Metode AHP dan TOPSIS
+# ☀️ SPK Lokasi PLTS (AHP dan TOPSIS)
+
+- Kelompok 6
+- kelas: D
+- Nama Kelompok:
+- Deswita Riani (2610312117)
+- Muhammad Syahril Ramadhan (2610312109)
+- Zahwa Naurah Naryomi (2610312110)
 
 ## 📌 Deskripsi Proyek
 
